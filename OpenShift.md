@@ -1,0 +1,1 @@
+- [Hot Deploying Applications](https://access.redhat.com/documentation/en-US/OpenShift/2.0/html/User_Guide/sect-OpenShift-User_Guide-Hot_Deploying_Applications.html)
