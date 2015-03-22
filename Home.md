@@ -5,3 +5,5 @@
 - [unpack-bower-dependency-maven-plugin](https://github.com/kaazing/unpack-bower-dependency-maven-plugin)
 
 Run Bower on OpenShift: http://www.tagwith.com/question_171804_trying-to-run-bower-install-on-an-openshift-app
+
+[What is Bower?](https://blog.openshift.com/day-1-bower-manage-your-client-side-dependencies/)
