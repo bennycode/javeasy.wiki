@@ -2,3 +2,4 @@
 - [Fetch Bower modules in your Maven build](https://bitbucket.org/cofarrell/bower-maven-plugin)
 - [Using npm, bower, and grunt with Maven](https://mrhanlon.com/posts/using-npm-bower-and-grunt-with-maven/)
 - [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin)
+- [unpack-bower-dependency-maven-plugin](https://github.com/kaazing/unpack-bower-dependency-maven-plugin)
