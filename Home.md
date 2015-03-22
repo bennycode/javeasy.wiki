@@ -1,3 +1,4 @@
 - [Making Maven Grunt](http://addyosmani.com/blog/making-maven-grunt/)
 - [Fetch Bower modules in your Maven build](https://bitbucket.org/cofarrell/bower-maven-plugin)
 - [Using npm, bower, and grunt with Maven](https://mrhanlon.com/posts/using-npm-bower-and-grunt-with-maven/)
+- [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin)
