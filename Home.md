@@ -3,3 +3,5 @@
 - [Using npm, bower, and grunt with Maven](https://mrhanlon.com/posts/using-npm-bower-and-grunt-with-maven/)
 - [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin)
 - [unpack-bower-dependency-maven-plugin](https://github.com/kaazing/unpack-bower-dependency-maven-plugin)
+
+Run Bower on OpenShift: http://www.tagwith.com/question_171804_trying-to-run-bower-install-on-an-openshift-app
