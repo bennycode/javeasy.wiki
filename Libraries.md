@@ -1,1 +1,2 @@
-- [EpicEditor](http://epiceditor.com/) — An Embeddable JavaScript Markdown Editor<
+- [EpicEditor](http://epiceditor.com/) — An Embeddable JavaScript Markdown Editor
+- [Markdown Editor Example with Vue.js](http://vuejs.org/examples/)
