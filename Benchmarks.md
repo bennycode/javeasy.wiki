@@ -21,4 +21,4 @@
 - http://getkirby.com/
 - http://monstra.org/ (cool shaky monstra!)
 - http://get-simple.info/
-- http://trendschau.net/blog/uebersicht-flat-file-cms
+- http://statamic.com/
