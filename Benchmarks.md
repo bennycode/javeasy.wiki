@@ -19,4 +19,6 @@
 - http://getgrav.org/
 - http://philecms.com/
 - http://getkirby.com/
-- http://monstra.org/
+- http://monstra.org/ (cool shaky monstra!)
+- http://get-simple.info/
+- http://trendschau.net/blog/uebersicht-flat-file-cms
