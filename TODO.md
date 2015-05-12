@@ -1,0 +1,5 @@
+- [] Move REST Service to OpenShift
+- [] Implement caching for REST Service
+- [] Implement Swagger support for REST Service
+- [] Implement Analytics for REST Service
+- [] Migrate MySQL database to CouchDB
