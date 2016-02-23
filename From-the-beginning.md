@@ -7,3 +7,5 @@
 - HTTP Frontend on http://127.0.0.1:8080/
 - Admin console listening on http://127.0.0.1:9990
 - Show `add-user.bat` script
+
+- NetBeans supports JSDoc 2: http://wiki.netbeans.org/JavaScript2
