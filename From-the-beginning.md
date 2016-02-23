@@ -1,6 +1,6 @@
 - Download WildFly zip
 - Unzip WildFly
-- Show start / stop via cmd
+- Show start / stop via cmd (https://docs.jboss.org/author/display/WFLY8/Command+line+parameters)
 - Add server via NetBeans menu
 - Show server in NetBeans Services menu
 - Start / stop server from NetBeans Services menu
