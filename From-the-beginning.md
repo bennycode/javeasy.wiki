@@ -1,0 +1,9 @@
+- Download WildFly zip
+- Unzip WildFly
+- Show start / stop via cmd
+- Add server via NetBeans menu
+- Show server in NetBeans Services menu
+- Start / stop server from NetBeans Services menu
+- HTTP Frontend on http://127.0.0.1:8080/
+- Admin console listening on http://127.0.0.1:9990
+- Show `add-user.bat` script
