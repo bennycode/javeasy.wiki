@@ -1,11 +1,11 @@
 - Download WildFly zip
 - Unzip WildFly
 - Show start / stop via cmd (https://docs.jboss.org/author/display/WFLY8/Command+line+parameters)
+- Show `add-user.bat` script
 - Add server via NetBeans menu
 - Show server in NetBeans Services menu
 - Start / stop server from NetBeans Services menu
 - HTTP Frontend on http://127.0.0.1:8080/
 - Admin console listening on http://127.0.0.1:9990
-- Show `add-user.bat` script
 
 - NetBeans supports JSDoc 2: http://wiki.netbeans.org/JavaScript2
